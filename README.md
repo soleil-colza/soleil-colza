@@ -1,4 +1,4 @@
-Co-founder of Arkor
+🇯🇵 Co-founder of Arkor.
 - [Twitter](https://x.com/slmhina)
 - [Work](https://www.arkor.dev)
 
