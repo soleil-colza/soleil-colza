@@ -1,5 +1,4 @@
-Former Android app developer, personally obsessed with Android OS reverse engineering, device sensors and Kotlin Multiplatform. 
-
+Co-founder @arkorlab
 - [Twitter](https://x.com/slmhina)
 - [Work](https://www.arkor.dev)
 
